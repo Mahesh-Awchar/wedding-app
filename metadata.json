@@ -1,0 +1,8 @@
+{
+  "name": "नितीन & नेहा's Wedding Invitation",
+  "description": "A luxurious, animated Marathi wedding invitation website with traditional aesthetics and interactive features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
